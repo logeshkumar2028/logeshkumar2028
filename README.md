@@ -72,8 +72,6 @@ I'm a **B.E. Computer Science & Engineering student** at **University College of
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=logeshkumar2028&show_icons=true&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=a78bfa&icon_color=60a5fa&text_color=c9d1d9&ring_color=a78bfa&border_radius=12" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=logeshkumar2028&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9&border_radius=12" alt="Top languages" />
 
 <br/>
 
