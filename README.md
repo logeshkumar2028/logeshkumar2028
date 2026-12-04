@@ -90,7 +90,7 @@ I'm a **B.E. Computer Science & Engineering student** at **University College of
 <div align="center">
 
 <a href="https://github.com/logeshkumar2028/ComicCraft">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=logeshkumar2028&repo=ComicCraft&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9&icon_color=60a5fa&border_radius=12" alt="ComicCraft repo card" />
+  
 </a>
 
 </div>
